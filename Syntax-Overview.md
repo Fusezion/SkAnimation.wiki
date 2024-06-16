@@ -46,7 +46,7 @@ Animation an armor stand pose to match a rotation with duration of time to anima
 
 
 <details>
-<summary>Structure</summary>
+<summary>Structures</summary>
 
 ## StructAnimation (v1.0.0)
 Create an animation base that can be applied to entities at a later date
@@ -59,5 +59,12 @@ Create an animation base that can be applied to entities at a later date
 ```
 </details>
 
-# TODO
-- Functions
+<details>
+<summary>Functions</summary>
+
+## Additions -> Functions -> Rotation (v1.0.0)
+Creates a new rotation based on an x, y, z value
+```applescript
+rotation(x:number, y:number, z:number)
+```
+</details>
