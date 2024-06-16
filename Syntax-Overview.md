@@ -58,3 +58,6 @@ Create an animation base that can be applied to entities at a later date
 		# animation code
 ```
 </details>
+
+# TODO
+- Functions
